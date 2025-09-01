@@ -1,0 +1,102 @@
+// 中文注释：由 tushare-docgen 自动生成，请勿手改
+
+// 中文注释：港股财务指标数据 - hk_fina_indicator 的参数类型
+export interface HkFinaIndicatorParams {
+  readonly ts_code: string; // 股票代码
+  readonly period?: string; // 报告期（格式：YYYYMMDD，每个季度最后一天的日期，如20241231)
+  readonly report_type?: string; // 报告期类型(Q1一季报Q2半年报Q3三季报Q4年报)
+  readonly start_date?: string; // 报告期开始时间（格式：YYYYMMDD）
+  readonly end_date?: string; // 报告结束始时间（格式：YYYYMMDD）
+  readonly limit?: number; // 单次返回数据长度
+  readonly offset?: number; // 请求数据的开始位移量
+}
+
+// 中文注释：港股财务指标数据 - hk_fina_indicator 的返回实体类型
+export interface HkFinaIndicatorEntity {
+  readonly ts_code: string; // 股票代码
+  readonly name: string; // 股票名称
+  readonly end_date: string; // 报告期
+  readonly report_type: string; // 报告期类型
+  readonly std_report_date: string; // 标准报告期
+  readonly per_netcash_operate: number; // 每股经营现金流(元)
+  readonly per_oi: number; // 每股营业收入(元)
+  readonly bps: number; // 每股净资产(元)
+  readonly basic_eps: number; // 基本每股收益(元)
+  readonly diluted_eps: number; // 稀释每股收益(元)
+  readonly operate_income: number; // 营业总收入(元)
+  readonly operate_income_yoy: number; // 营业总收入同比增长(%)
+  readonly gross_profit: number; // 毛利润(元)
+  readonly gross_profit_yoy: number; // 毛利润同比增长(%)
+  readonly holder_profit: number; // 归母净利润(元)
+  readonly holder_profit_yoy: number; // 归母净利润同比增长(%)
+  readonly gross_profit_ratio: number; // 毛利率(%)
+  readonly eps_ttm: number; // ttm每股收益(元)
+  readonly operate_income_qoq: number; // 营业总收入滚动环比增长(%)
+  readonly net_profit_ratio: number; // 净利率(%)
+  readonly roe_avg: number; // 平均净资产收益率(%)
+  readonly gross_profit_qoq: number; // 毛利润滚动环比增长(%)
+  readonly roa: number; // 总资产净利率(%)
+  readonly holder_profit_qoq: number; // 归母净利润滚动环比增长(%)
+  readonly roe_yearly: number; // 年化净资产收益率(%)
+  readonly roic_yearly: number; // 年化投资回报率(%)
+  readonly total_assets: number; // 资产总额
+  readonly total_liabilities: number; // 负债总额
+  readonly tax_ebt: number; // 所得税/利润总额(%)
+  readonly ocf_sales: number; // 经营现金流/营业收入(%)
+  readonly total_parent_equity: number; // 本公司权益持有人应占权益
+  readonly debt_asset_ratio: number; // 资产负债率(%)
+  readonly operate_profit: number; // 经营盈利
+  readonly pretax_profit: number; // 除税前盈利
+  readonly netcash_operate: number; // 经营活动所得现金流量净额
+  readonly netcash_invest: number; // 投资活动耗用现金流量净额
+  readonly netcash_finance: number; // 融资活动耗用现金流量净额
+  readonly end_cash: number; // 期末的现金及现金等价物
+  readonly divi_ratio: number; // 分红比例
+  readonly dividend_rate: number; // 股息率
+  readonly current_ratio: number; // 流动比率(倍)
+  readonly common_acs: number; // 普通股应计股息
+  readonly currentdebt_debt: number; // 流动负债/总负债(%)
+  readonly issued_common_shares: number; // 已发行普通股
+  readonly hk_common_shares: number; // 港股本
+  readonly per_shares: number; // 每手股数
+  readonly total_market_cap: number; // 总市值
+  readonly hksk_market_cap: number; // 港股市值
+  readonly pe_ttm: number; // 滚动市盈率
+  readonly pb_ttm: number; // 滚动市净率
+  readonly report_date_sq: string; // 季报日期
+  readonly report_type_sq: string; // 报告类型
+  readonly operate_income_sq: number; // 营业收入
+  readonly dps_hkd: number; // 每股股息（港元）
+  readonly operate_income_qoq_sq: number; // 营业收入环比
+  readonly net_profit_ratio_sq: number; // 净利润率
+  readonly holder_profit_sq: number; // 归属于股东净利润
+  readonly holder_profit_qoq_sq: number; // 归母净利润环比
+  readonly roe_avg_sq: number; // 平均净资产收益率
+  readonly pe_ttm_sq: number; // 季报滚动市盈率
+  readonly pb_ttm_sq: number; // 季报滚动市净率
+  readonly roa_sq: number; // 总资产收益率
+  readonly start_date: number; // 会计年度起始日
+  readonly fiscal_year: number; // 会计年度截止日
+  readonly currency: string; // 币种 港元（hkd）
+  readonly is_cny_code: number; // 是否人民币代码
+  readonly dps_hkd_ly: number; // 上一年每股股息
+  readonly org_type: string; // 企业类型
+  readonly premium_income: number; // 保费收入
+  readonly premium_income_yoy: number; // 保费收入同比
+  readonly net_interest_income: number; // 净利息收入
+  readonly net_interest_income_yoy: number; // 净利息收入同比
+  readonly fee_commission_income: number; // 手续费及佣金收入
+  readonly fee_commission_income_yoy: number; // 手续费及佣金收入同比
+  readonly accounts_rece_tdays: number; // 应收账款周转率(次)
+  readonly inventory_tdays: number; // 存货周转率(次)
+  readonly current_assets_tdays: number; // 流动资产周转率(次)
+  readonly total_assets_tdays: number; // 总资产周转率(次)
+  readonly premium_expense: number; // 保险赔付支出
+  readonly loan_deposit: number; // 贷款/存款
+  readonly loan_equity: number; // 贷款/股东权益
+  readonly loan_assets: number; // 贷款/总资产
+  readonly deposit_equity: number; // 存款/股东权益
+  readonly deposit_assets: number; // 存款/总资产
+  readonly equity_multiplier: number; // 权益乘数
+  readonly equity_ratio: number; // 产权比率
+}

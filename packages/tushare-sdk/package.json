@@ -1,0 +1,52 @@
+{
+  "name": "@tushare/sdk",
+  "version": "1.1.2",
+  "description": "Tushare Pro 门面聚合 SDK",
+  "keywords": [
+    "tushare",
+    "stock",
+    "finance",
+    "api",
+    "china",
+    "sdk"
+  ],
+  "author": "kshern@live.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kshern/tushare-ts.git",
+    "directory": "packages/tushare-sdk"
+  },
+  "homepage": "https://github.com/kshern/tushare-ts#readme",
+  "license": "Apache-2.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.build.json --noEmit",
+    "clean": "rimraf dist",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@tushare/core": "^0.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "rimraf": "^6.0.1",
+    "vitest": "^2.0.5"
+  }
+}

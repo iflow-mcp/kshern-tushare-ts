@@ -1,0 +1,677 @@
+{
+  "count": 112,
+  "items": [
+    {
+      "id": 19,
+      "navLabel": "基金列表",
+      "apiTitle": "公募基金列表",
+      "apiName": "fund_basic"
+    },
+    {
+      "id": 25,
+      "navLabel": "股票列表",
+      "apiTitle": "基础信息",
+      "apiName": "stock_basic"
+    },
+    {
+      "id": 27,
+      "navLabel": "历史日线",
+      "apiTitle": "日线行情",
+      "apiName": "daily"
+    },
+    {
+      "id": 74,
+      "navLabel": "交易所公告",
+      "apiTitle": "交易所公告(mytoken)",
+      "apiName": "exchange_ann"
+    },
+    {
+      "id": 88,
+      "navLabel": "台湾电子产业月营收",
+      "apiTitle": "台湾电子产业月度营收",
+      "apiName": "tmt_twincome"
+    },
+    {
+      "id": 92,
+      "navLabel": "交易所Twitter数据",
+      "apiTitle": "数字货币交易所Twitter",
+      "apiName": "exchange_twitter"
+    },
+    {
+      "id": 103,
+      "navLabel": "分红送股数据",
+      "apiTitle": "分红送股",
+      "apiName": "dividend"
+    },
+    {
+      "id": 106,
+      "navLabel": "龙虎榜每日统计单",
+      "apiTitle": "龙虎榜每日明细",
+      "apiName": "top_list"
+    },
+    {
+      "id": 107,
+      "navLabel": "龙虎榜机构交易单",
+      "apiTitle": "龙虎榜机构明细",
+      "apiName": "top_inst"
+    },
+    {
+      "id": 111,
+      "navLabel": "股权质押明细数据",
+      "apiTitle": "股权质押明细",
+      "apiName": "pledge_detail"
+    },
+    {
+      "id": 116,
+      "navLabel": "影院日度票房",
+      "apiTitle": "影院每日票房",
+      "apiName": "bo_cinema"
+    },
+    {
+      "id": 118,
+      "navLabel": "基金管理人",
+      "apiTitle": "公募基金公司",
+      "apiName": "fund_company"
+    },
+    {
+      "id": 119,
+      "navLabel": "基金净值",
+      "apiTitle": "公募基金净值",
+      "apiName": "fund_nav"
+    },
+    {
+      "id": 120,
+      "navLabel": "基金分红",
+      "apiTitle": "公募基金分红",
+      "apiName": "fund_div"
+    },
+    {
+      "id": 121,
+      "navLabel": "基金持仓",
+      "apiTitle": "公募基金持仓数据",
+      "apiName": "fund_portfolio"
+    },
+    {
+      "id": 123,
+      "navLabel": "IPO新股上市",
+      "apiTitle": "IPO新股列表",
+      "apiName": "new_share"
+    },
+    {
+      "id": 125,
+      "navLabel": "概念股分类表",
+      "apiTitle": "概念股分类",
+      "apiName": "concept"
+    },
+    {
+      "id": 126,
+      "navLabel": "概念股明细列表",
+      "apiTitle": "概念股列表",
+      "apiName": "concept_detail"
+    },
+    {
+      "id": 127,
+      "navLabel": "ETF日线行情",
+      "apiTitle": "场内基金日线行情",
+      "apiName": "fund_daily"
+    },
+    {
+      "id": 135,
+      "navLabel": "合约信息",
+      "apiTitle": "期货合约信息表",
+      "apiName": "fut_basic"
+    },
+    {
+      "id": 138,
+      "navLabel": "日线行情",
+      "apiTitle": "期货日线行情",
+      "apiName": "fut_daily"
+    },
+    {
+      "id": 139,
+      "navLabel": "每日持仓排名",
+      "apiTitle": "每日成交持仓排名",
+      "apiName": "fut_holding"
+    },
+    {
+      "id": 141,
+      "navLabel": "每日结算参数",
+      "apiTitle": "结算参数",
+      "apiName": "fut_settle"
+    },
+    {
+      "id": 143,
+      "navLabel": "新闻快讯（短讯）",
+      "apiTitle": "新闻资讯",
+      "apiName": "news"
+    },
+    {
+      "id": 149,
+      "navLabel": "Shibor利率",
+      "apiTitle": "Shibor利率数据",
+      "apiName": "shibor"
+    },
+    {
+      "id": 152,
+      "navLabel": "Libor利率",
+      "apiTitle": "Libor拆借利率",
+      "apiName": "libor"
+    },
+    {
+      "id": 154,
+      "navLabel": "新闻联播文字稿",
+      "apiTitle": "新闻联播",
+      "apiName": "cctv_news"
+    },
+    {
+      "id": 155,
+      "navLabel": "南华期货指数行情",
+      "apiTitle": "指数日线行情",
+      "apiName": "index_daily"
+    },
+    {
+      "id": 162,
+      "navLabel": "财报披露日期表",
+      "apiTitle": "财报披露计划",
+      "apiName": "disclosure_date"
+    },
+    {
+      "id": 164,
+      "navLabel": "股票开户数据（停）",
+      "apiTitle": "股票账户开户数据",
+      "apiName": "stk_account"
+    },
+    {
+      "id": 165,
+      "navLabel": "股票开户数据（旧）",
+      "apiTitle": "股票账户开户数据（旧）",
+      "apiName": "stk_account_old"
+    },
+    {
+      "id": 166,
+      "navLabel": "股东人数",
+      "apiTitle": "股东户数",
+      "apiName": "stk_holdernumber"
+    },
+    {
+      "id": 176,
+      "navLabel": "上市公司公告",
+      "apiTitle": "全量公告",
+      "apiName": "anns_d"
+    },
+    {
+      "id": 180,
+      "navLabel": "全国电视剧备案公示数据",
+      "apiTitle": "全国拍摄制作电视剧备案数据",
+      "apiName": "teleplay_record"
+    },
+    {
+      "id": 185,
+      "navLabel": "可转债基础信息",
+      "apiTitle": "可转债基本信息",
+      "apiName": "cb_basic"
+    },
+    {
+      "id": 191,
+      "navLabel": "港股基础信息",
+      "apiTitle": "港股列表",
+      "apiName": "hk_basic"
+    },
+    {
+      "id": 192,
+      "navLabel": "港股日线行情",
+      "apiTitle": "港股行情",
+      "apiName": "hk_daily"
+    },
+    {
+      "id": 195,
+      "navLabel": "新闻通讯（长篇）",
+      "apiTitle": "新闻通讯",
+      "apiName": "major_news"
+    },
+    {
+      "id": 199,
+      "navLabel": "ETF复权因子",
+      "apiTitle": "基金复权因子",
+      "apiName": "fund_adj"
+    },
+    {
+      "id": 201,
+      "navLabel": "国债收益率曲线",
+      "apiTitle": "中债收益率曲线",
+      "apiName": "yc_cb"
+    },
+    {
+      "id": 207,
+      "navLabel": "基金规模",
+      "apiTitle": "基金规模数据",
+      "apiName": "fund_share"
+    },
+    {
+      "id": 211,
+      "navLabel": "国际主要指数",
+      "apiTitle": "国际指数",
+      "apiName": "index_global"
+    },
+    {
+      "id": 215,
+      "navLabel": "沪深市场每日交易统计",
+      "apiTitle": "市场交易统计",
+      "apiName": "daily_info"
+    },
+    {
+      "id": 219,
+      "navLabel": "国债收益率曲线利率",
+      "apiTitle": "国债收益率曲线利率（日频）",
+      "apiName": "us_tycr"
+    },
+    {
+      "id": 223,
+      "navLabel": "国债长期利率平均值",
+      "apiTitle": "国债实际长期利率平均值",
+      "apiName": "us_trltr"
+    },
+    {
+      "id": 227,
+      "navLabel": "国内生产总值（GDP）",
+      "apiTitle": "GDP",
+      "apiName": "cn_gdp"
+    },
+    {
+      "id": 228,
+      "navLabel": "居民消费价格指数（CPI）",
+      "apiTitle": "居民消费价格指数",
+      "apiName": "cn_cpi"
+    },
+    {
+      "id": 233,
+      "navLabel": "全球财经事件",
+      "apiTitle": "财经日历",
+      "apiName": "eco_cal"
+    },
+    {
+      "id": 238,
+      "navLabel": "数字货币k线行情",
+      "apiTitle": "数字货币分钟",
+      "apiName": "coin_bar"
+    },
+    {
+      "id": 242,
+      "navLabel": "货币供应量（月）",
+      "apiTitle": "货币供应量",
+      "apiName": "cn_m"
+    },
+    {
+      "id": 245,
+      "navLabel": "工业生产者出厂价格指数（PPI）",
+      "apiTitle": "工业生产者出厂价格指数",
+      "apiName": "cn_ppi"
+    },
+    {
+      "id": 252,
+      "navLabel": "美股基础信息",
+      "apiTitle": "美股列表",
+      "apiName": "us_basic"
+    },
+    {
+      "id": 254,
+      "navLabel": "美股日线行情",
+      "apiTitle": "美股行情",
+      "apiName": "us_daily"
+    },
+    {
+      "id": 259,
+      "navLabel": "同花顺行业概念板块",
+      "apiTitle": "同花顺板块指数",
+      "apiName": "ths_index"
+    },
+    {
+      "id": 260,
+      "navLabel": "同花顺概念和行业指数行情",
+      "apiTitle": "同花顺板块指数行情",
+      "apiName": "ths_daily"
+    },
+    {
+      "id": 261,
+      "navLabel": "同花顺行业概念成分",
+      "apiTitle": "同花顺概念板块成分",
+      "apiName": "ths_member"
+    },
+    {
+      "id": 262,
+      "navLabel": "股票历史列表",
+      "apiTitle": "备用列表",
+      "apiName": "bak_basic"
+    },
+    {
+      "id": 267,
+      "navLabel": "券商月度金股",
+      "apiTitle": "券商每月荐股",
+      "apiName": "broker_recommend"
+    },
+    {
+      "id": 268,
+      "navLabel": "深圳市场每日交易情况",
+      "apiTitle": "深圳市场每日交易概况",
+      "apiName": "sz_daily_info"
+    },
+    {
+      "id": 271,
+      "navLabel": "大宗交易",
+      "apiTitle": "债券大宗交易",
+      "apiName": "bond_blk"
+    },
+    {
+      "id": 275,
+      "navLabel": "机构调研数据",
+      "apiTitle": "机构调研表",
+      "apiName": "stk_surv"
+    },
+    {
+      "id": 284,
+      "navLabel": "上海黄金基础信息",
+      "apiTitle": "黄金现货基础信息",
+      "apiName": "sge_basic"
+    },
+    {
+      "id": 285,
+      "navLabel": "上海黄金现货日行情",
+      "apiTitle": "现货黄金日行情",
+      "apiName": "sge_daily"
+    },
+    {
+      "id": 292,
+      "navLabel": "券商盈利预测数据",
+      "apiTitle": "卖方盈利预测数据",
+      "apiName": "report_rc"
+    },
+    {
+      "id": 295,
+      "navLabel": "中央结算系统持股统计",
+      "apiTitle": "中央结算系统持股汇总",
+      "apiName": "ccass_hold"
+    },
+    {
+      "id": 296,
+      "navLabel": "股票技术面因子",
+      "apiTitle": "股票技术因子",
+      "apiName": "stk_factor"
+    },
+    {
+      "id": 298,
+      "navLabel": "涨跌停和炸板数据",
+      "apiTitle": "涨跌停列表（新）",
+      "apiName": "limit_list_d"
+    },
+    {
+      "id": 304,
+      "navLabel": "港股分钟行情",
+      "apiTitle": "港股分钟",
+      "apiName": "hk_mins"
+    },
+    {
+      "id": 308,
+      "navLabel": "中信行业指数日行情",
+      "apiTitle": "中信行业指数行情",
+      "apiName": "ci_daily"
+    },
+    {
+      "id": 310,
+      "navLabel": "社融增量（月度）",
+      "apiTitle": "社融数据（月度）",
+      "apiName": "sf_month"
+    },
+    {
+      "id": 311,
+      "navLabel": "市场游资最全名录",
+      "apiTitle": "游资名录",
+      "apiName": "hm_list"
+    },
+    {
+      "id": 312,
+      "navLabel": "游资交易每日明细",
+      "apiTitle": "游资每日明细",
+      "apiName": "hm_detail"
+    },
+    {
+      "id": 313,
+      "navLabel": "历史分钟行情",
+      "apiTitle": "期货分钟es",
+      "apiName": "ft_mins"
+    },
+    {
+      "id": 320,
+      "navLabel": "同花顺App热榜数",
+      "apiTitle": "同花顺热板",
+      "apiName": "ths_hot"
+    },
+    {
+      "id": 321,
+      "navLabel": "东方财富App热榜",
+      "apiTitle": "东方财富热板",
+      "apiName": "dc_hot"
+    },
+    {
+      "id": 325,
+      "navLabel": "采购经理指数（PMI）",
+      "apiTitle": "采购经理人指数",
+      "apiName": "cn_pmi"
+    },
+    {
+      "id": 326,
+      "navLabel": "融资融券标的（盘前）",
+      "apiTitle": "融资融券标的（新）",
+      "apiName": "margin_secs"
+    },
+    {
+      "id": 327,
+      "navLabel": "申万行业指数日行情",
+      "apiTitle": "申万行业日线行情",
+      "apiName": "sw_daily"
+    },
+    {
+      "id": 328,
+      "navLabel": "股票技术面因子(专业版）",
+      "apiTitle": "股票技术因子(专业版)",
+      "apiName": "stk_factor_pro"
+    },
+    {
+      "id": 329,
+      "navLabel": "每日股本（盘前）",
+      "apiTitle": "盘前数据",
+      "apiName": "stk_premarket"
+    },
+    {
+      "id": 332,
+      "navLabel": "转融券交易汇总(停）",
+      "apiTitle": "转融券交易汇总",
+      "apiName": "slb_sec"
+    },
+    {
+      "id": 333,
+      "navLabel": "转融券交易明细(停）",
+      "apiTitle": "转融券交易明细",
+      "apiName": "slb_sec_detail"
+    },
+    {
+      "id": 334,
+      "navLabel": "做市借券交易汇总(停）",
+      "apiTitle": "做市借券交易汇总",
+      "apiName": "slb_len_mm"
+    },
+    {
+      "id": 335,
+      "navLabel": "申万行业成分（分级）",
+      "apiTitle": "申万行业成分构成",
+      "apiName": "index_member_all"
+    },
+    {
+      "id": 336,
+      "navLabel": "周/月线行情(每日更新)",
+      "apiTitle": "股票周/月线行情(每日更新)",
+      "apiName": "stk_weekly_monthly"
+    },
+    {
+      "id": 340,
+      "navLabel": "实时分钟行情",
+      "apiTitle": "最新行情-期货-分钟",
+      "apiName": "rt_fut_min"
+    },
+    {
+      "id": 341,
+      "navLabel": "期权分钟行情",
+      "apiTitle": "期权分钟",
+      "apiName": "opt_mins"
+    },
+    {
+      "id": 347,
+      "navLabel": "榜单数据（开盘啦）",
+      "apiTitle": "开盘啦板单数据",
+      "apiName": "kpl_list"
+    },
+    {
+      "id": 350,
+      "navLabel": "题材数据（开盘啦）",
+      "apiTitle": "开盘啦题材库",
+      "apiName": "kpl_concept"
+    },
+    {
+      "id": 351,
+      "navLabel": "题材成分（开盘啦）",
+      "apiTitle": "开盘啦题材成分",
+      "apiName": "kpl_concept_cons"
+    },
+    {
+      "id": 355,
+      "navLabel": "同花顺涨跌停榜单",
+      "apiTitle": "涨跌停榜单（同花顺）",
+      "apiName": "limit_list_ths"
+    },
+    {
+      "id": 356,
+      "navLabel": "涨停股票连板天梯",
+      "apiTitle": "连板天梯",
+      "apiName": "limit_step"
+    },
+    {
+      "id": 357,
+      "navLabel": "涨停最强板块统计",
+      "apiTitle": "最强板块统计",
+      "apiName": "limit_cpt_list"
+    },
+    {
+      "id": 358,
+      "navLabel": "指数技术面因子(专业版)",
+      "apiTitle": "指数技术因子(专业版)",
+      "apiName": "idx_factor_pro"
+    },
+    {
+      "id": 359,
+      "navLabel": "基金技术面因子(专业版)",
+      "apiTitle": "场内基金技术因子(专业版)",
+      "apiName": "fund_factor_pro"
+    },
+    {
+      "id": 363,
+      "navLabel": "东方财富概念成分",
+      "apiTitle": "东方财富板块成分",
+      "apiName": "dc_member"
+    },
+    {
+      "id": 364,
+      "navLabel": "神奇九转指标",
+      "apiTitle": "神奇9转指标",
+      "apiName": "stk_nineturn"
+    },
+    {
+      "id": 365,
+      "navLabel": "周/月线复权行情(每日更新)",
+      "apiTitle": "股票周/月线行情(复权--每日更新)",
+      "apiName": "stk_week_month_adj"
+    },
+    {
+      "id": 366,
+      "navLabel": "上证e互动问答",
+      "apiTitle": "上证E互动",
+      "apiName": "irm_qa_sh"
+    },
+    {
+      "id": 367,
+      "navLabel": "深证易互动问答",
+      "apiTitle": "深证互动易",
+      "apiName": "irm_qa_sz"
+    },
+    {
+      "id": 368,
+      "navLabel": "期货合约涨跌停价格",
+      "apiTitle": "合约涨跌停价格（盘前）",
+      "apiName": "ft_limit"
+    },
+    {
+      "id": 369,
+      "navLabel": "开盘竞价成交（当日）",
+      "apiTitle": "当日集合竞价",
+      "apiName": "stk_auction"
+    },
+    {
+      "id": 370,
+      "navLabel": "历史分钟",
+      "apiTitle": "股票基金指数es分钟",
+      "apiName": "stk_mins"
+    },
+    {
+      "id": 371,
+      "navLabel": "板块资金流向（THS)",
+      "apiTitle": "板块资金流向（THS）",
+      "apiName": "moneyflow_cnt_ths"
+    },
+    {
+      "id": 372,
+      "navLabel": "实时K线",
+      "apiTitle": "实时日线",
+      "apiName": "rt_k"
+    },
+    {
+      "id": 374,
+      "navLabel": "实时分钟",
+      "apiTitle": "A股实时分钟",
+      "apiName": "rt_min"
+    },
+    {
+      "id": 375,
+      "navLabel": "北交所新旧代码对照",
+      "apiTitle": "北交所新旧代码映射",
+      "apiName": "bse_mapping"
+    },
+    {
+      "id": 382,
+      "navLabel": "东财概念和行业指数行情",
+      "apiTitle": "东财概念板块行情",
+      "apiName": "dc_daily"
+    },
+    {
+      "id": 385,
+      "navLabel": "ETF基本信息",
+      "apiTitle": "ETF基础信息",
+      "apiName": "etf_basic"
+    },
+    {
+      "id": 386,
+      "navLabel": "ETF基准指数",
+      "apiTitle": "ETF基准指数列表",
+      "apiName": "etf_index"
+    },
+    {
+      "id": 387,
+      "navLabel": "ETF分钟行情",
+      "apiTitle": "股票基金指数es分钟",
+      "apiName": "stk_mins"
+    },
+    {
+      "id": 392,
+      "navLabel": "可转债技术面因子(专业版）",
+      "apiTitle": "可转债技术因子(专业版)",
+      "apiName": "cb_factor_pro"
+    }
+  ]
+}

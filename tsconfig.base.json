@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ES2020",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2020", "DOM"],
+    "strict": true,
+    "declaration": true,
+    "sourceMap": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@tushare/core": ["packages/core/src"],
+      "@tushare/sdk": ["packages/tushare-sdk/src/index.dev.ts"],
+      "tushare-nav": ["packages/tushare-docgen/out/nav.json"],
+      "tushare-apis": ["packages/tushare-docgen/out/apis.json"]
+    }
+  }
+}

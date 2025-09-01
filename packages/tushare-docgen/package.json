@@ -1,0 +1,26 @@
+{
+  "name": "tushare-docgen",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "gen": "pnpm run gen:json && pnpm run gen:types && pnpm run gen:search-index",
+    "gen:json": "cross-env DOCGEN_OUTPUT=json tsx src/index.ts",
+    "gen:types": "cross-env DOCGEN_OUTPUT=types tsx src/index.ts",
+    "gen:search-index": "tsx src/build-search-index.ts",
+    "gen:from-json": "pnpm run gen:types && pnpm run gen:search-index",
+    "gen:only": "cross-env DOCGEN_STEP=rest tsx src/index.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "undici": "^6.19.8",
+    "change-case": "^5.4.4"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "tsx": "^4.15.7",
+    "typescript": "^5.5.4",
+    "@types/node": "^22.7.5"
+  }
+}

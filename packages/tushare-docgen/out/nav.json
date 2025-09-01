@@ -1,0 +1,1752 @@
+[
+  {
+    "id": 2,
+    "title": "数据接口",
+    "desc": "数据接口",
+    "children": [
+      {
+        "id": 14,
+        "title": "股票数据",
+        "desc": "",
+        "children": [
+          {
+            "id": 24,
+            "title": "基础数据",
+            "desc": "",
+            "children": [
+              {
+                "id": 25,
+                "title": "股票列表",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 329,
+                "title": "每日股本（盘前）",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 26,
+                "title": "交易日历",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 397,
+                "title": "ST股票列表",
+                "desc": "ST股票列表",
+                "children": []
+              },
+              {
+                "id": 398,
+                "title": "沪深港通股票列表",
+                "desc": "沪深港通股票列表",
+                "children": []
+              },
+              {
+                "id": 100,
+                "title": "股票曾用名",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 112,
+                "title": "上市公司基本信息",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 193,
+                "title": "上市公司管理层",
+                "desc": "上市公司管理层",
+                "children": []
+              },
+              {
+                "id": 194,
+                "title": "管理层薪酬和持股",
+                "desc": "管理层薪酬和持股",
+                "children": []
+              },
+              {
+                "id": 375,
+                "title": "北交所新旧代码对照",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 123,
+                "title": "IPO新股上市",
+                "desc": "新股上市",
+                "children": []
+              },
+              {
+                "id": 262,
+                "title": "股票历史列表",
+                "desc": "备用基础信息",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": 15,
+            "title": "行情数据",
+            "desc": "",
+            "children": [
+              {
+                "id": 27,
+                "title": "历史日线",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 372,
+                "title": "实时K线",
+                "desc": "股票实时日线行情",
+                "children": []
+              },
+              {
+                "id": 370,
+                "title": "历史分钟",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 374,
+                "title": "实时分钟",
+                "desc": "获取全A实时分钟数据",
+                "children": []
+              },
+              {
+                "id": 336,
+                "title": "周/月线行情(每日更新)",
+                "desc": "股票周/月线行情(每日更新)",
+                "children": []
+              },
+              {
+                "id": 365,
+                "title": "周/月线复权行情(每日更新)",
+                "desc": "股票周/月线行情(复权--每日更新)",
+                "children": []
+              },
+              {
+                "id": 144,
+                "title": "周线行情",
+                "desc": "周线行情",
+                "children": []
+              },
+              {
+                "id": 145,
+                "title": "月线行情",
+                "desc": "获取A股月线行情",
+                "children": []
+              },
+              {
+                "id": 146,
+                "title": "复权行情",
+                "desc": "复权行情",
+                "children": []
+              },
+              {
+                "id": 28,
+                "title": "复权因子",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 315,
+                "title": "实时Tick（爬虫）",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 316,
+                "title": "实时成交（爬虫）",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 317,
+                "title": "实时排名（爬虫）",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 32,
+                "title": "每日指标",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 109,
+                "title": "通用行情接口",
+                "desc": "通用行情接口",
+                "children": []
+              },
+              {
+                "id": 183,
+                "title": "每日涨跌停价格",
+                "desc": "每日涨跌停价格",
+                "children": []
+              },
+              {
+                "id": 214,
+                "title": "每日停复牌信息",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 48,
+                "title": "沪深股通十大成交股",
+                "desc": "获取沪股通、深股通每日前十大成交股数据",
+                "children": []
+              },
+              {
+                "id": 49,
+                "title": "港股通十大成交股",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 196,
+                "title": "港股通每日成交统计",
+                "desc": "港股通每日成交统计",
+                "children": []
+              },
+              {
+                "id": 197,
+                "title": "港股通每月成交统计",
+                "desc": "港股通每月成交统计",
+                "children": []
+              },
+              {
+                "id": 255,
+                "title": "备用行情",
+                "desc": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": 16,
+            "title": "财务数据",
+            "desc": "",
+            "children": [
+              {
+                "id": 33,
+                "title": "利润表",
+                "desc": "A股利润表",
+                "children": []
+              },
+              {
+                "id": 36,
+                "title": "资产负债表",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 44,
+                "title": "现金流量表",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 45,
+                "title": "业绩预告",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 46,
+                "title": "业绩快报",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 103,
+                "title": "分红送股数据",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 79,
+                "title": "财务指标数据",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 80,
+                "title": "财务审计意见",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 81,
+                "title": "主营业务构成",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 162,
+                "title": "财报披露日期表",
+                "desc": "财报披露日期",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": 17,
+            "title": "参考数据",
+            "desc": "",
+            "children": [
+              {
+                "id": 61,
+                "title": "前十大股东",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 62,
+                "title": "前十大流通股东",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 110,
+                "title": "股权质押统计数据",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 111,
+                "title": "股权质押明细数据",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 124,
+                "title": "股票回购",
+                "desc": "股票回购数据",
+                "children": []
+              },
+              {
+                "id": 125,
+                "title": "概念股分类表",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 126,
+                "title": "概念股明细列表",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 160,
+                "title": "限售股解禁",
+                "desc": "限售股解禁",
+                "children": []
+              },
+              {
+                "id": 161,
+                "title": "大宗交易",
+                "desc": "大宗交易",
+                "children": []
+              },
+              {
+                "id": 164,
+                "title": "股票开户数据（停）",
+                "desc": "股票开户数据",
+                "children": []
+              },
+              {
+                "id": 165,
+                "title": "股票开户数据（旧）",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 166,
+                "title": "股东人数",
+                "desc": "股东数据",
+                "children": []
+              },
+              {
+                "id": 175,
+                "title": "股东增减持",
+                "desc": "股东增减持",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": 291,
+            "title": "特色数据",
+            "desc": "",
+            "children": [
+              {
+                "id": 292,
+                "title": "券商盈利预测数据",
+                "desc": "获取卖方盈利预测数据",
+                "children": []
+              },
+              {
+                "id": 293,
+                "title": "每日筹码及胜率",
+                "desc": "获取A股每日的筹码平均成本和胜率情况",
+                "children": []
+              },
+              {
+                "id": 294,
+                "title": "每日筹码分布",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 296,
+                "title": "股票技术面因子",
+                "desc": "获取股票每日常用技术面因子数据",
+                "children": []
+              },
+              {
+                "id": 328,
+                "title": "股票技术面因子(专业版）",
+                "desc": "获取股票每日技术面因子数据，用于跟踪股票当前走势情况，数据由Tushare社区自产，覆盖全历史",
+                "children": []
+              },
+              {
+                "id": 295,
+                "title": "中央结算系统持股统计",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 274,
+                "title": "中央结算系统持股明细",
+                "desc": "获取中央结算系统持股明细数据",
+                "children": []
+              },
+              {
+                "id": 188,
+                "title": "沪深股通持股明细",
+                "desc": "沪深股通持股明细",
+                "children": []
+              },
+              {
+                "id": 353,
+                "title": "股票开盘集合竞价数据",
+                "desc": "股票开盘集合竞价数据",
+                "children": []
+              },
+              {
+                "id": 354,
+                "title": "股票收盘集合竞价数据",
+                "desc": "股票收盘集合竞价数据",
+                "children": []
+              },
+              {
+                "id": 364,
+                "title": "神奇九转指标",
+                "desc": "神奇九转指标",
+                "children": []
+              },
+              {
+                "id": 399,
+                "title": "AH股比价",
+                "desc": "AH股比价",
+                "children": []
+              },
+              {
+                "id": 275,
+                "title": "机构调研数据",
+                "desc": "获取机构调研",
+                "children": []
+              },
+              {
+                "id": 267,
+                "title": "券商月度金股",
+                "desc": "获取券商月度金股",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": 330,
+            "title": "两融及转融通",
+            "desc": "",
+            "children": [
+              {
+                "id": 58,
+                "title": "融资融券交易汇总",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 59,
+                "title": "融资融券交易明细",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 326,
+                "title": "融资融券标的（盘前）",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 332,
+                "title": "转融券交易汇总(停）",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 331,
+                "title": "转融资交易汇总",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 333,
+                "title": "转融券交易明细(停）",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 334,
+                "title": "做市借券交易汇总(停）",
+                "desc": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": 342,
+            "title": "资金流向数据",
+            "desc": null,
+            "children": [
+              {
+                "id": 170,
+                "title": "个股资金流向",
+                "desc": "个股资金流向",
+                "children": []
+              },
+              {
+                "id": 348,
+                "title": "个股资金流向（THS）",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 349,
+                "title": "个股资金流向（DC）",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 371,
+                "title": "板块资金流向（THS)",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 343,
+                "title": "行业资金流向（THS）",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 344,
+                "title": "板块资金流向（DC）",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 345,
+                "title": "大盘资金流向（DC）",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 47,
+                "title": "沪深港通资金流向",
+                "desc": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": 346,
+            "title": "打板专题数据",
+            "desc": null,
+            "children": [
+              {
+                "id": 350,
+                "title": "题材数据（开盘啦）",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 351,
+                "title": "题材成分（开盘啦）",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 347,
+                "title": "榜单数据（开盘啦）",
+                "desc": "获取开盘啦涨、跌停等板单数据",
+                "children": []
+              },
+              {
+                "id": 106,
+                "title": "龙虎榜每日统计单",
+                "desc": "龙虎榜每日交易明细",
+                "children": []
+              },
+              {
+                "id": 355,
+                "title": "同花顺涨跌停榜单",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 107,
+                "title": "龙虎榜机构交易单",
+                "desc": "龙虎榜机构交易明细数据",
+                "children": []
+              },
+              {
+                "id": 298,
+                "title": "涨跌停和炸板数据",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 356,
+                "title": "涨停股票连板天梯",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 357,
+                "title": "涨停最强板块统计",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 259,
+                "title": "同花顺行业概念板块",
+                "desc": "同花顺",
+                "children": []
+              },
+              {
+                "id": 260,
+                "title": "同花顺概念和行业指数行情",
+                "desc": "同花顺行情",
+                "children": []
+              },
+              {
+                "id": 261,
+                "title": "同花顺行业概念成分",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 362,
+                "title": "东方财富概念板块",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 363,
+                "title": "东方财富概念成分",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 382,
+                "title": "东财概念和行业指数行情",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 369,
+                "title": "开盘竞价成交（当日）",
+                "desc": "获取当日开盘集合竞价成交数据，每天9点25后可获取当日集合竞价成交情况",
+                "children": []
+              },
+              {
+                "id": 311,
+                "title": "市场游资最全名录",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 312,
+                "title": "游资交易每日明细",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 320,
+                "title": "同花顺App热榜数",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 321,
+                "title": "东方财富App热榜",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 376,
+                "title": "通达信板块信息",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 377,
+                "title": "通达信板块成分",
+                "desc": null,
+                "children": []
+              },
+              {
+                "id": 378,
+                "title": "通达信板块行情",
+                "desc": null,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 384,
+        "title": "ETF专题",
+        "desc": null,
+        "children": [
+          {
+            "id": 385,
+            "title": "ETF基本信息",
+            "desc": "获取国内ETF基础信息",
+            "children": []
+          },
+          {
+            "id": 386,
+            "title": "ETF基准指数",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 387,
+            "title": "ETF分钟行情",
+            "desc": null,
+            "children": []
+          },
+          {
+            "id": 127,
+            "title": "ETF日线行情",
+            "desc": "场内基金日线行情",
+            "children": []
+          },
+          {
+            "id": 199,
+            "title": "ETF复权因子",
+            "desc": "基金复权因子",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 93,
+        "title": "指数专题",
+        "desc": "",
+        "children": [
+          {
+            "id": 94,
+            "title": "指数基本信息",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 95,
+            "title": "指数日线行情",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 171,
+            "title": "指数周线行情",
+            "desc": "指数周线行情",
+            "children": []
+          },
+          {
+            "id": 172,
+            "title": "指数月线行情",
+            "desc": "指数月线行情",
+            "children": []
+          },
+          {
+            "id": 96,
+            "title": "指数成分和权重",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 128,
+            "title": "大盘指数每日指标",
+            "desc": "大盘指数每日指标",
+            "children": []
+          },
+          {
+            "id": 335,
+            "title": "申万行业成分（分级）",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 181,
+            "title": "申万行业分类",
+            "desc": "申万行业分类",
+            "children": []
+          },
+          {
+            "id": 327,
+            "title": "申万行业指数日行情",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 373,
+            "title": "中信行业成分",
+            "desc": null,
+            "children": []
+          },
+          {
+            "id": 308,
+            "title": "中信行业指数日行情",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 211,
+            "title": "国际主要指数",
+            "desc": "获取国际指数行情",
+            "children": []
+          },
+          {
+            "id": 358,
+            "title": "指数技术面因子(专业版)",
+            "desc": "指数技术面因子(专业版)",
+            "children": []
+          },
+          {
+            "id": 268,
+            "title": "深圳市场每日交易情况",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 215,
+            "title": "沪深市场每日交易统计",
+            "desc": "市场每日交易统计",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "title": "公募基金",
+        "desc": "",
+        "children": [
+          {
+            "id": 19,
+            "title": "基金列表",
+            "desc": "公募基金列表",
+            "children": []
+          },
+          {
+            "id": 118,
+            "title": "基金管理人",
+            "desc": "管理人",
+            "children": []
+          },
+          {
+            "id": 208,
+            "title": "基金经理",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 207,
+            "title": "基金规模",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 119,
+            "title": "基金净值",
+            "desc": "基金净值",
+            "children": []
+          },
+          {
+            "id": 120,
+            "title": "基金分红",
+            "desc": "基金分红数据",
+            "children": []
+          },
+          {
+            "id": 121,
+            "title": "基金持仓",
+            "desc": "基金持仓",
+            "children": []
+          },
+          {
+            "id": 359,
+            "title": "基金技术面因子(专业版)",
+            "desc": "基金技术面因子(专业版)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 134,
+        "title": "期货数据",
+        "desc": "期货数据",
+        "children": [
+          {
+            "id": 135,
+            "title": "合约信息",
+            "desc": "期货合约列表",
+            "children": []
+          },
+          {
+            "id": 137,
+            "title": "交易日历",
+            "desc": "交易日历",
+            "children": []
+          },
+          {
+            "id": 337,
+            "title": "期货周/月线行情(每日更新)",
+            "desc": "期货周/月线行情(每日更新)",
+            "children": []
+          },
+          {
+            "id": 138,
+            "title": "日线行情",
+            "desc": "期货日线行情",
+            "children": []
+          },
+          {
+            "id": 313,
+            "title": "历史分钟行情",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 340,
+            "title": "实时分钟行情",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 314,
+            "title": "历史Tick行情",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 140,
+            "title": "仓单日报",
+            "desc": "仓单日报",
+            "children": []
+          },
+          {
+            "id": 141,
+            "title": "每日结算参数",
+            "desc": "结算参数",
+            "children": []
+          },
+          {
+            "id": 139,
+            "title": "每日持仓排名",
+            "desc": "每日持仓排名",
+            "children": []
+          },
+          {
+            "id": 155,
+            "title": "南华期货指数行情",
+            "desc": "南华期货指数行情",
+            "children": []
+          },
+          {
+            "id": 189,
+            "title": "期货主力与连续合约",
+            "desc": "期货主力(连续)合约与月合约映射",
+            "children": []
+          },
+          {
+            "id": 216,
+            "title": "期货主要品种交易周报",
+            "desc": "期货主要品种交易周报",
+            "children": []
+          },
+          {
+            "id": 368,
+            "title": "期货合约涨跌停价格",
+            "desc": null,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 283,
+        "title": "现货数据",
+        "desc": "现货数据",
+        "children": [
+          {
+            "id": 284,
+            "title": "上海黄金基础信息",
+            "desc": "现货基础信息",
+            "children": []
+          },
+          {
+            "id": 285,
+            "title": "上海黄金现货日行情",
+            "desc": "黄金日行情",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 157,
+        "title": "期权数据",
+        "desc": "期权",
+        "children": [
+          {
+            "id": 158,
+            "title": "期权合约信息",
+            "desc": "期权合约信息",
+            "children": []
+          },
+          {
+            "id": 159,
+            "title": "期权日线行情",
+            "desc": "期权日线行情",
+            "children": []
+          },
+          {
+            "id": 341,
+            "title": "期权分钟行情",
+            "desc": null,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 184,
+        "title": "债券专题",
+        "desc": "",
+        "children": [
+          {
+            "id": 185,
+            "title": "可转债基础信息",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 269,
+            "title": "可转债赎回信息",
+            "desc": "可转债赎回信息",
+            "children": []
+          },
+          {
+            "id": 305,
+            "title": "可转债票面利率",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 186,
+            "title": "可转债发行",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 187,
+            "title": "可转债行情",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 392,
+            "title": "可转债技术面因子(专业版）",
+            "desc": "可转债技术面因子(专业版）",
+            "children": []
+          },
+          {
+            "id": 246,
+            "title": "可转债转股价变动",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 247,
+            "title": "可转债转股结果",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 256,
+            "title": "债券回购日行情",
+            "desc": "获取债券回购日行情",
+            "children": []
+          },
+          {
+            "id": 322,
+            "title": "柜台流通式债券报价",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 323,
+            "title": "柜台流通式债券最优报价",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 271,
+            "title": "大宗交易",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 272,
+            "title": "大宗交易明细",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 201,
+            "title": "国债收益率曲线",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 233,
+            "title": "全球财经事件",
+            "desc": "财经日历",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 177,
+        "title": "外汇数据",
+        "desc": "外汇",
+        "children": [
+          {
+            "id": 178,
+            "title": "外汇基础信息（海外）",
+            "desc": "外汇基础信息（海外）",
+            "children": []
+          },
+          {
+            "id": 179,
+            "title": "外汇日线行情",
+            "desc": "外汇日线行情",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 190,
+        "title": "港股数据",
+        "desc": "港股",
+        "children": [
+          {
+            "id": 191,
+            "title": "港股基础信息",
+            "desc": "港股列表",
+            "children": []
+          },
+          {
+            "id": 250,
+            "title": "港股交易日历",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 339,
+            "title": "港股复权行情",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 192,
+            "title": "港股日线行情",
+            "desc": "港股日线行情",
+            "children": []
+          },
+          {
+            "id": 304,
+            "title": "港股分钟行情",
+            "desc": "港股分钟数据",
+            "children": []
+          },
+          {
+            "id": 383,
+            "title": "港股实时日线",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 389,
+            "title": "港股利润表",
+            "desc": null,
+            "children": []
+          },
+          {
+            "id": 390,
+            "title": "港股资产负债表",
+            "desc": null,
+            "children": []
+          },
+          {
+            "id": 391,
+            "title": "港股现金流量表",
+            "desc": null,
+            "children": []
+          },
+          {
+            "id": 388,
+            "title": "港股财务指标数据",
+            "desc": "港股财务指标数据",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 251,
+        "title": "美股数据",
+        "desc": "美股数据",
+        "children": [
+          {
+            "id": 252,
+            "title": "美股基础信息",
+            "desc": "美股基础信息",
+            "children": []
+          },
+          {
+            "id": 253,
+            "title": "美股交易日历",
+            "desc": "交易日历",
+            "children": []
+          },
+          {
+            "id": 254,
+            "title": "美股日线行情",
+            "desc": "美股行情",
+            "children": []
+          },
+          {
+            "id": 338,
+            "title": "美股复权行情",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 394,
+            "title": "美股利润表",
+            "desc": "美股利润表",
+            "children": []
+          },
+          {
+            "id": 395,
+            "title": "美股资产负债表",
+            "desc": "美股资产负债表",
+            "children": []
+          },
+          {
+            "id": 396,
+            "title": "美股现金流量表",
+            "desc": "美股现金流量表",
+            "children": []
+          },
+          {
+            "id": 393,
+            "title": "美股财务指标数据",
+            "desc": "美股财务指标数据",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 82,
+        "title": "行业经济",
+        "desc": "",
+        "children": [
+          {
+            "id": 83,
+            "title": "TMT行业",
+            "desc": "",
+            "children": [
+              {
+                "id": 88,
+                "title": "台湾电子产业月营收",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 87,
+                "title": "台湾电子产业月营收明细",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 113,
+                "title": "电影月度票房",
+                "desc": "电影月度票房",
+                "children": []
+              },
+              {
+                "id": 114,
+                "title": "电影周度票房",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 115,
+                "title": "电影日度票房",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 116,
+                "title": "影院日度票房",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 156,
+                "title": "全国电影剧本备案数据",
+                "desc": "全国电影剧本备案数据",
+                "children": []
+              },
+              {
+                "id": 180,
+                "title": "全国电视剧备案公示数据",
+                "desc": "",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 147,
+        "title": "宏观经济",
+        "desc": "宏观",
+        "children": [
+          {
+            "id": 224,
+            "title": "国内宏观",
+            "desc": "",
+            "children": [
+              {
+                "id": 148,
+                "title": "利率数据",
+                "desc": "利率",
+                "children": [
+                  {
+                    "id": 149,
+                    "title": "Shibor利率",
+                    "desc": "Shibor利率",
+                    "children": []
+                  },
+                  {
+                    "id": 150,
+                    "title": "Shibor报价数据",
+                    "desc": "Shibor报价数据",
+                    "children": []
+                  },
+                  {
+                    "id": 151,
+                    "title": "LPR贷款基础利率",
+                    "desc": "LPR贷款基础利率",
+                    "children": []
+                  },
+                  {
+                    "id": 152,
+                    "title": "Libor利率",
+                    "desc": "Libor拆借利率",
+                    "children": []
+                  },
+                  {
+                    "id": 153,
+                    "title": "Hibor利率",
+                    "desc": "Hibor利率",
+                    "children": []
+                  },
+                  {
+                    "id": 173,
+                    "title": "温州民间借贷利率",
+                    "desc": "温州民间借贷利率",
+                    "children": []
+                  },
+                  {
+                    "id": 174,
+                    "title": "广州民间借贷利率",
+                    "desc": "广州民间借贷利率",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": 225,
+                "title": "国民经济",
+                "desc": "国民经济核算数据",
+                "children": [
+                  {
+                    "id": 227,
+                    "title": "国内生产总值（GDP）",
+                    "desc": "GDP数据",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": 226,
+                "title": "价格指数",
+                "desc": "",
+                "children": [
+                  {
+                    "id": 228,
+                    "title": "居民消费价格指数（CPI）",
+                    "desc": "获取CPI居民消费价格指数",
+                    "children": []
+                  },
+                  {
+                    "id": 245,
+                    "title": "工业生产者出厂价格指数（PPI）",
+                    "desc": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": 240,
+                "title": "金融",
+                "desc": "",
+                "children": [
+                  {
+                    "id": 241,
+                    "title": "货币供应量",
+                    "desc": "",
+                    "children": [
+                      {
+                        "id": 242,
+                        "title": "货币供应量（月）",
+                        "desc": "获取货币供应量月度数据",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 309,
+                    "title": "社会融资",
+                    "desc": "",
+                    "children": [
+                      {
+                        "id": 310,
+                        "title": "社融增量（月度）",
+                        "desc": "",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 324,
+                "title": "景气度",
+                "desc": "",
+                "children": [
+                  {
+                    "id": 325,
+                    "title": "采购经理指数（PMI）",
+                    "desc": "",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 217,
+            "title": "国际宏观",
+            "desc": "国际宏观经济",
+            "children": [
+              {
+                "id": 218,
+                "title": "美国利率",
+                "desc": "美国利率统计",
+                "children": [
+                  {
+                    "id": 219,
+                    "title": "国债收益率曲线利率",
+                    "desc": "美国国债每日收益率曲线",
+                    "children": []
+                  },
+                  {
+                    "id": 220,
+                    "title": "国债实际收益率曲线利率",
+                    "desc": "获取美国国债实际收益率曲线利率数据",
+                    "children": []
+                  },
+                  {
+                    "id": 221,
+                    "title": "短期国债利率",
+                    "desc": "获取美国短期国债利率数据",
+                    "children": []
+                  },
+                  {
+                    "id": 222,
+                    "title": "国债长期利率",
+                    "desc": "获取美国国债长期利率数据",
+                    "children": []
+                  },
+                  {
+                    "id": 223,
+                    "title": "国债长期利率平均值",
+                    "desc": "获取美国国债长期利率平均值数据",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 263,
+        "title": "财富管理",
+        "desc": "",
+        "children": [
+          {
+            "id": 264,
+            "title": "基金销售行业数据",
+            "desc": "",
+            "children": [
+              {
+                "id": 265,
+                "title": "各渠道公募基金销售保有规模占比",
+                "desc": "",
+                "children": []
+              },
+              {
+                "id": 266,
+                "title": "销售机构公募基金销售保有规模",
+                "desc": "",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 142,
+        "title": "大模型语料专题数据",
+        "desc": "特色大数据",
+        "children": [
+          {
+            "id": 143,
+            "title": "新闻快讯（短讯）",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 195,
+            "title": "新闻通讯（长篇）",
+            "desc": "长篇新闻",
+            "children": []
+          },
+          {
+            "id": 154,
+            "title": "新闻联播文字稿",
+            "desc": "新闻联播文字稿",
+            "children": []
+          },
+          {
+            "id": 176,
+            "title": "上市公司公告",
+            "desc": "上市公司公告原文",
+            "children": []
+          },
+          {
+            "id": 366,
+            "title": "上证e互动问答",
+            "desc": null,
+            "children": []
+          },
+          {
+            "id": 367,
+            "title": "深证易互动问答",
+            "desc": null,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 244,
+        "title": "社区捐助",
+        "desc": "",
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "title": "另类数据",
+    "desc": "区块链",
+    "children": [
+      {
+        "id": 3,
+        "title": "基础数据",
+        "desc": "",
+        "children": [
+          {
+            "id": 54,
+            "title": "全球数字货币列表",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 55,
+            "title": "全球区块链项目Logo",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 56,
+            "title": "全球区块链项目白皮书",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 51,
+            "title": "交易所交易对",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 66,
+            "title": "全球数字货币交易所",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 67,
+            "title": "全球数字货币交易所Logo",
+            "desc": "",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "title": "行情数据",
+        "desc": "",
+        "children": [
+          {
+            "id": 57,
+            "title": "数字货币每日市值",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 64,
+            "title": "交易所交易费率",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 76,
+            "title": "比特币每日市值",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 77,
+            "title": "比特币每日量价",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 99,
+            "title": "优币指数成分",
+            "desc": "获取优币指数成分所对应的流通市值、权重以及指数调仓日价格等数据。",
+            "children": []
+          },
+          {
+            "id": 238,
+            "title": "数字货币k线行情",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 258,
+            "title": "交易所交易对（新）",
+            "desc": "",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 69,
+        "title": "资讯公告",
+        "desc": "",
+        "children": [
+          {
+            "id": 70,
+            "title": "金色财经",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 71,
+            "title": "巴比特",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 73,
+            "title": "币世界",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 74,
+            "title": "交易所公告",
+            "desc": "",
+            "children": []
+          },
+          {
+            "id": 92,
+            "title": "交易所Twitter数据",
+            "desc": "获取Twitter上数字货币交易所发布的消息",
+            "children": []
+          },
+          {
+            "id": 105,
+            "title": "Twitter大V数据",
+            "desc": "获取Twitter上数字货币领域大V的消息",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]
