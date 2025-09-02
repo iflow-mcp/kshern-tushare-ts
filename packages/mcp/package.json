@@ -1,6 +1,6 @@
 {
   "name": "@tushare/mcp",
-  "version": "0.1.18",
+  "version": "0.2.1",
   "description": "Tushare MCP 服务 - 基于 @tushare/sdk 的 Model Context Protocol 实现",
   "keywords": [
     "tushare",
@@ -42,7 +42,7 @@
     "assets"
   ],
   "scripts": {
-    "build": "pnpm run clean && tsc -p tsconfig.build.json && cp -r assets dist/",
+    "build": "pnpm run clean && tsc -p tsconfig.build.json",
     "typecheck": "tsc -p tsconfig.build.json --noEmit",
     "clean": "rimraf dist",
     "test": "vitest run",
@@ -54,7 +54,7 @@
   },
   "dependencies": {
     "@tushare/core": "npm:@tushare/core@0.1.3",
-    "@tushare/sdk": "npm:@tushare/sdk@^1.1.2",
+    "@tushare/sdk": "npm:@tushare/sdk@^1.2.0",
     "@modelcontextprotocol/sdk": "^1.0.0"
   },
   "devDependencies": {
